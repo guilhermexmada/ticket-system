@@ -1,7 +1,11 @@
 {
-    "name": "ticket-system",
-    "private": "true",
-    "devDependencies": {
-        "typescript": "^7.1.2"
-    }
+  "name": "ticket-system",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
 }
