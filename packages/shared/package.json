@@ -2,5 +2,10 @@
   "name": "@ticket-system/shared",
   "version": "0.0.0",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "exports": "./src/index.ts",
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck"
+  }
 }

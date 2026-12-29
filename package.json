@@ -1,4 +1,7 @@
 {
     "name": "ticket-system",
-    "private": "true"
+    "private": "true",
+    "devDependencies": {
+        "typescript": "^7.1.2"
+    }
 }
